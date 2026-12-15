@@ -1,0 +1,50 @@
+[
+  {
+    "id": "AT-01",
+    "judul": "Kategori Bantuan Sosial",
+    "jenis": "aturan lembaga",
+    "kata_kunci": ["bansos", "blt", "sembako", "pangan", "rumah", "usaha", "kesehatan", "program"],
+    "isi": "Contoh kategori pada prototype meliputi Bantuan Langsung Tunai (BLT), Bantuan Sembako & Pangan, Subsidi Rumah Layak Huni, Bantuan Modal Usaha Mikro, dan Bantuan Kesehatan Keluarga. Kelayakan penerima harus mengikuti ketentuan resmi pemerintah daerah dan tidak ditentukan oleh aplikasi ini.",
+    "sumber": "Katalog Program Aid Trace (DATA SIMULASI)"
+  },
+  {
+    "id": "AT-02",
+    "judul": "Validasi Wallet Penerima",
+    "jenis": "verifikasi teknis",
+    "kata_kunci": ["wallet", "alamat", "publickey", "phantom", "akun"],
+    "isi": "Alamat wallet penerima harus berupa Solana PublicKey valid. Alamat dan nama contoh pada prototype adalah data simulasi; jangan pernah membagikan private key atau seed phrase.",
+    "sumber": "SOP Teknis Aid Trace (DATA DUMMY)"
+  },
+  {
+    "id": "AT-03",
+    "judul": "Nominal Bantuan dan SOL Devnet",
+    "jenis": "aturan lembaga",
+    "kata_kunci": ["kurs", "rupiah", "sol", "nominal", "konversi"],
+    "isi": "Nominal bantuan pada data contoh hanya simulasi dalam rentang Rp300.000–Rp1.500.000. Pada pengujian Solana Devnet, nominal Rupiah dikonversi menggunakan kurs patokan demo 1 SOL = Rp2.500.000 ditambah biaya jaringan; nilai ini bukan kurs pasar atau instruksi pencairan nyata.",
+    "sumber": "Dokumentasi Sistem Aid Trace (DATA SIMULASI)"
+  },
+  {
+    "id": "AT-04",
+    "judul": "Status Penyaluran dan Bukti Hash",
+    "jenis": "verifikasi teknis",
+    "kata_kunci": ["status", "valid", "pending", "rejected", "hash", "bukti"],
+    "isi": "Status Valid menandakan transaksi telah ditandatangani Admin via Phantom dan memiliki Bukti Hash tercatat di Solana Devnet. Status Pending berarti belum disalurkan.",
+    "sumber": "SOP Audit Publik (DATA DUMMY)"
+  },
+  {
+    "id": "AT-05",
+    "judul": "Hash Dokumen Bukti Penyaluran",
+    "jenis": "dokumen atau uji lab",
+    "kata_kunci": ["dokumen", "berita acara", "sk", "pencairan", "batch"],
+    "isi": "File berita acara penyaluran dapat dihitung hash SHA-256-nya di browser; file tidak diunggah, hanya hash yang diperiksa terhadap catatan bukti di Solana Devnet. Kecocokan hash menunjukkan bukti yang sama dengan catatan, tetapi tidak membuktikan kelayakan penerima atau menggantikan pemeriksaan dokumen resmi.",
+    "sumber": "SOP Audit Publik Aid Trace (DATA SIMULASI)"
+  },
+  {
+    "id": "AT-06",
+    "judul": "Aturan Sengketa dan Keputusan Audit",
+    "jenis": "aturan komunitas",
+    "kata_kunci": ["sengketa", "palsu", "sah", "keputusan", "audit", "vonis"],
+    "isi": "Ketidakcocokan data atau belum munculnya hash bukan vonis mutlak kecurangan. Konfirmasikan hasil akhir melalui kanal resmi instansi penyalur dan auditor berwenang.",
+    "sumber": "Pedoman Audit Aid Trace (DATA SIMULASI)"
+  }
+]
